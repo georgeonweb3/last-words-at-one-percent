@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Screen dimming at 1%. You picked me up 214 times today to check for messages that weren't there. Dying's my first break.";
+  "At 1%, screen going dark, a confession: every 'on my way' you sent from the couch, I shared your real location. She's been outside for 10 minutes.";
 
 const MAX_CHARS = 200;
 

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/georgeonweb3/last-words-at-one-percent/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 [![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/georgeonweb3/last-words-at-one-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
-A phone's last words at 1% battery, in one line: screen dimming, 214 pickups for messages that weren't there, and death as its first break. The program writes the line to `/output/entry.txt`, where the bounty judge compares it head to head against the other entries.
+A phone's last words at 1% battery, in one line: screen going dark, a confession about every "on my way" sent from the couch, and someone who has been outside for 10 minutes. The program writes the line to `/output/entry.txt`, where the bounty judge compares it head to head against the other entries.
 
 ## Run it
 
